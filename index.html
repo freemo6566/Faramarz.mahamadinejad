@@ -55,7 +55,7 @@ button{font-family:inherit;cursor:pointer}
 .stats-honor{grid-column:1/-1;margin-top:4px;padding-top:10px;border-top:1px dashed var(--line);color:var(--acc);font-weight:600;font-size:.92rem;line-height:1.8}
 section{padding:60px 0 6px}
 section[id],#contact{scroll-margin-top:90px}
-#plaques { scroll-margin-top: 90px; }
+#plaques{scroll-margin-top:90px}
 .kicker{color:var(--acc);font-weight:600;font-size:.88rem}
 h2{font-size:1.9rem;margin:2px 0 24px;font-weight:700}
 .about{display:grid;grid-template-columns:1.6fr 1fr;gap:36px}
@@ -79,7 +79,8 @@ h2{font-size:1.9rem;margin:2px 0 24px;font-weight:700}
 .pub.h{display:none}
 .books{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:22px}
 .book{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;gap:16px;align-items:center}
-.cov{flex:0 0 96px;height:136px;border-radius:4px 10px 10px 4px;background:linear-gradient(150deg,#14213d,#2c3f75);border-left:5px solid #d4ac5b;color:#f7f4ee;font-family:"Noto Naskh Arabic",serif;font-size:.85rem;line-height:1.5;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px;box-shadow:-6px 8px 18px rgba(0,0,0,.25)}
+.cov{flex:0 0 96px;height:136px;border-radius:4px 10px 10px 4px;background:linear-gradient(150deg,#14213d,#2c3f75);border-left:5px solid #d4ac5b;color:#f7f4ee;font-family:"Noto Naskh Arabic",serif;font-size:.85rem;line-height:1.5;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px;box-shadow:-6px 8px 18px rgba(0,0,0,.25);overflow:hidden}
+.cov img{width:100%;height:100%;object-fit:cover;display:block}
 .book h3{margin:0 0 4px;font-size:1.02rem}
 .book p{margin:2px 0;color:var(--mute);font-size:.85rem}
 .dl{display:inline-block;margin-top:8px;padding:5px 14px;border-radius:20px;background:var(--acc2);color:var(--bg);text-decoration:none;font-size:.82rem;font-weight:600}
@@ -103,12 +104,17 @@ footer{text-align:center;color:var(--mute);font-size:.84rem;padding:14px 0 30px}
 .gitem:hover{transform:translateY(-4px);border-color:var(--acc);box-shadow:0 10px 30px rgba(20,33,61,.1)}
 .gitem img{width:100%;height:270px;object-fit:contain;display:block;background:var(--bg2)}
 .gitem figcaption{padding:10px 14px;font-size:.88rem;color:var(--mute);text-align:center}
+.articles{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.art{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:8px}
+.art h3{margin:0;font-size:1.05rem}
+.art p{margin:0;color:var(--mute);font-size:.9rem}
+.art .dl{align-self:flex-start}
 </style>
 </head>
 <body class="nojs">
 <header>
 <div class="bar"><span class="logo">محمدی‌نژاد</span>
-<nav class="links" aria-label="منوی اصلی"><a class="l" href="#about">معرفی</a><a class="l" href="#research">تخصص‌ها</a><a class="l" href="#books">کتاب‌ها</a><a class="l" href="#pubs">آثار</a><a class="l" href="#cv">رزومه</a><a class="l" href="#contact">تماس</a></nav>
+<nav class="links" aria-label="منوی اصلی"><a class="l" href="#about">معرفی</a><a class="l" href="#research">تخصص‌ها</a><a class="l" href="#books">کتاب‌ها</a><a class="l" href="#pubs">افتخارات</a><a class="l" href="#articles">مقاله‌ها</a><a class="l" href="#cv">رزومه</a><a class="l" href="#plaques">لوح‌های تقدیر</a><a class="l" href="#contact">تماس</a></nav>
 <button id="th" aria-label="تغییر تم">◐</button></div>
 <nav class="top-plaques" aria-label="نوار لوح‌های تقدیر">
 <a href="#plaques" title="لوح تقدیر سازمان عقیدتی سیاسی ارتش"><img src="gallery1.jpg" alt="لوح تقدیر سازمان عقیدتی سیاسی ارتش" decoding="async" onerror="this.parentElement.remove()"></a>
@@ -137,9 +143,9 @@ footer{text-align:center;color:var(--mute);font-size:.84rem;padding:14px 0 30px}
 
 <div class="stats"><div class="wrap">
 <div><b>۲۳</b><span>سال سابقه مدیریت و تجربه اجرایی</span></div>
-<div><b>۱۵ دوره</b> <span>نمایشگاه (۱۴ دوره دزفول + ۱ دوره مهرآباد)</span></div>
+<div><b>۱۵ دوره</b><span>نمایشگاه (۱۴ دوره دزفول + ۱ دوره مهرآباد)</span></div>
 <div><b>۳</b><span>جلد کتاب منتشرشده</span></div>
-<div class="stats-honor">پژوهشگر برتر اداره عقیدتی سیاسی نهاجا در سال‌های ۱۴۰۴ و ۱۴۰۵</div>
+<div class="stats-honor">پژوهشگر برتر اداره عقیدتی سیاسی نیروی هوایی ارتش در سال‌های ۱۴۰۴ و ۱۴۰۵</div>
 </div></div>
 
 <section id="about"><div class="wrap rv">
@@ -147,11 +153,11 @@ footer{text-align:center;color:var(--mute);font-size:.84rem;padding:14px 0 30px}
 <h2>معرفی و مسیر حرفه‌ای</h2>
 <div class="about">
 <div>
-<p>من فرامرز محمدی‌نژاد، دارای کارشناسی مدیریت دولتی و کارشناسی ارشد توسعه منابع انسانی هستم. ۲۳ سال در سازمان عقیدتی سیاسی ارتش جمهوری اسلامی ایران خدمت کرده‌ام؛ ۱۲ سال مدیریت فرهنگی و روابط عمومی پایگاه شکاری وحدتی، تدریس دروس سازمانی عقیدتی سیاسی، راهنمایی اردوهای راهیان نور و راهیان پیشرفت و روایت‌گری دفاع مقدس بخشی از این مسیر بوده است. در مجموع ۲۳ سال از عمر حرفه‌ای خود را در عرصه مدیریت گذرانده‌ام؛ سال‌هایی سرشار از تجربه در حوزه‌های روابط عمومی و مدیریت داخلی که به من آموخت سازمان‌ها وقتی زنده و پویا می‌مانند که انسان‌ها در آن‌ها دیده شوند، آموزش ببینند و انگیزه داشته باشند.</p>
+<p>من فرامرز محمدی‌نژاد، دارای کارشناسی مدیریت دولتی و کارشناسی ارشد توسعه منابع انسانی هستم. ۲۳ سال خدمت صادقانه در ارتش جمهوری اسلامی ایران را با تعهد به حفظ تمامیت ارضی ایران عزیز و الگو قرار دادن شعار «ارتش فدای ملت» پشت سر گذاشته‌ام و به درجه سرهنگ دومی نائل شده‌ام. ۱۲ سال مدیریت فرهنگی و روابط عمومی پایگاه شکاری وحدتی، تدریس دروس سازمانی عقیدتی سیاسی، راهنمایی اردوهای راهیان نور و راهیان پیشرفت و روایت‌گری دفاع مقدس بخشی از این مسیر بوده است.</p>
 <p>در کنار مسئولیت‌های سازمانی، افتخار طراحی، برنامه‌ریزی و مدیریت ۱۵ دوره نمایشگاه (۱۴ دوره دزفول + ۱ دوره مهرآباد) در قالب نمایشگاه بزرگ هوایی راهیان‌نور را از سال ۱۳۹۱ تا ۱۴۰۵ در کارنامه دارم؛ رویدادی که فرصتی برای زنده نگه داشتن یاد و خاطره رشادت‌های هشت سال دفاع مقدس و عمل به جهاد تبیین برای نسل امروز است. همچنین مدیر اجرایی نمایشگاه دفاع مقدس مهرآباد در سال ۱۴۰۰ بوده‌ام.</p>
-<p>افتخار کسب عنوان <b>پژوهشگر برتر اداره عقیدتی سیاسی نهاجا در سال‌های ۱۴۰۴ و ۱۴۰۵</b> و شرکت در جشنواره‌های فرهنگی و هنری ارتش و کسب عناوین برتر نیز حاصل این مسیر خدمت و پژوهش بوده است.</p>
+<p>افتخار کسب عنوان <b>پژوهشگر برتر اداره عقیدتی سیاسی نیروی هوایی ارتش در سال‌های ۱۴۰۴ و ۱۴۰۵</b>، شرکت در جشنواره‌های فرهنگی و هنری ارتش و کسب عناوین برتر در جشنواره‌های سرود، تئاتر و فضای مجازی در سطح نیروی هوایی و کل ارتش نیز حاصل این مسیر خدمت و پژوهش بوده است.</p>
 <p>در حوزه رسانه و تصویر نیز به عنوان <b>متخصص ساخت ویدیوهای تبلیغاتی و تیزر</b> فعالیت کرده‌ام؛ طراح و کارگردان کلیپ‌های تبلیغاتی نیروی هوایی، طراح صحنه و دکور بوده‌ام و افتخار همکاری به عنوان <b>مشاور نظامی</b> در فیلم سینمایی «منصور» و مستندهای شاخص «شکارچی» و «خفاش» را داشته‌ام.</p>
-<p>دغدغه اصلی من در سال‌های اخیر، انتقال تجربه‌ها و یافته‌های علمی به زندگی روزمره مردم بوده است؛ از همین رو در کنار پژوهش در حوزه آموزش و بهسازی، مدیریت استعداد و یادگیری سازمانی، سه کتاب در حوزه‌های سواد رسانه‌ای، سبک زندگی سالم و تاریخ شفاهی شهدا تألیف و گردآوری کرده‌ام.</p>
+<p>دغدغه اصلی من در سال‌های اخیر، انتقال تجربه‌ها و یافته‌های علمی به زندگی روزمره مردم بوده است؛ از همین رو در کنار پژوهش در حوزه آموزش و بهسازی، مدیریت استعداد و یادگیری سازمانی، سه کتاب در حوزه‌های سواد رسانه‌ای، سبک زندگی سالم و تاریخ شفاهی شهدا تألیف و گردآوری کرده‌ام و چندین مقاله در حوزه رسانه در نشریات مختلف ارتش به چاپ رسانده‌ام.</p>
 </div>
 <blockquote class="quote">«رشد واقعی، حاصل تغییرات کوچک و پیوسته در انتخاب‌های روزانه است؛ چه در یک سازمان بزرگ، چه در فضای دیجیتال و چه در قاب تصویر.»<small>فرامرز محمدی‌نژاد</small></blockquote>
 </div>
@@ -176,9 +182,9 @@ footer{text-align:center;color:var(--mute);font-size:.84rem;padding:14px 0 30px}
 <div class="kicker">تألیف و گردآوری</div>
 <h2>کتاب‌ها</h2>
 <div class="books">
-<div class="book"><div class="cov">زندگی دیجیتال سالم</div><div><h3>زندگی دیجیتال سالم</h3><p><b>نقش:</b> تألیف | <b>چاپ اول:</b> زمستان ۱۴۰۴</p><p>راهنمای کاربردی برای استفاده هوشمندانه، هدفمند و ایمن از فضای مجازی؛ شامل ۸ فصل، تمرین‌های عملی و چک‌لیست‌های سلامت دیجیتال.</p><a class="dl" href="zendegi-digital.pdf" download data-goatcounter-click="dl-zendegi-digital" data-goatcounter-title="دانلود کتاب زندگی دیجیتال سالم" data-goatcounter-no-session="1">دانلود PDF کتاب</a></div></div>
-<div class="book"><div class="cov">معمار زندگی سالم: خود باش</div><div><h3>معمار زندگی سالم: خود باش</h3><p><b>نقش:</b> تألیف | <b>ناشر:</b> سرودانا | <b>چاپ اول:</b> زمستان ۱۴۰۵</p><p>۴۰ راز تغییرساز برای بهترین نسخه از خودت؛ در چهار محور معماری ذهن، تغذیه، بدن و جذابیت فردی و حضور اجتماعی.</p><a class="dl" href="memar-zendegi-salem.pdf" download data-goatcounter-click="dl-memar-zendegi" data-goatcounter-title="دانلود کتاب معمار زندگی سالم: خود باش" data-goatcounter-no-session="1">دانلود PDF کتاب</a></div></div>
-<div class="book"><div class="cov">پرواز در آتش</div><div><h3>پرواز در آتش: شهدای پایگاه شکاری وحدتی</h3><p><b>نقش:</b> گردآوری (با رحمت‌الله رجبی) | <b>ناشر:</b> پارس اندیش | <b>چاپ اول:</b> ۱۴۰۳</p><p>جلد اول (کارکنان وظیفه)؛ مستندسازی زندگی‌نامه، وصیت‌نامه و تصاویر شهدای پایگاه شکاری وحدتی و رشادت‌های کارکنان وظیفه، فنی و خلبانان.</p><a class="dl" href="parvaz-dar-atash.pdf" download data-goatcounter-click="dl-parvaz-dar-atash" data-goatcounter-title="دانلود کتاب پرواز در آتش: شهدای پایگاه شکاری وحدتی" data-goatcounter-no-session="1">دانلود PDF کتاب</a></div></div>
+<div class="book"><div class="cov"><img src="cover-digital.jpg" alt="جلد کتاب زندگی دیجیتال سالم" loading="lazy" onerror="this.style.display='none'"></div><div><h3>زندگی دیجیتال سالم</h3><p><b>نقش:</b> تألیف | <b>چاپ اول:</b> زمستان ۱۴۰۴</p><p>راهنمای کاربردی برای استفاده هوشمندانه، هدفمند و ایمن از فضای مجازی؛ شامل ۸ فصل، تمرین‌های عملی و چک‌لیست‌های سلامت دیجیتال.</p><a class="dl" href="zendegi-digital.pdf" download data-goatcounter-click="dl-zendegi-digital" data-goatcounter-title="دانلود کتاب زندگی دیجیتال سالم" data-goatcounter-no-session="1">دانلود PDF کتاب</a></div></div>
+<div class="book"><div class="cov"><img src="cover-memar.jpg" alt="جلد کتاب معمار زندگی سالم: خود باش" loading="lazy" onerror="this.style.display='none'"></div><div><h3>معمار زندگی سالم: خود باش</h3><p><b>نقش:</b> تألیف | <b>ناشر:</b> سرودانا | <b>چاپ اول:</b> زمستان ۱۴۰۵</p><p>۴۰ راز تغییرساز برای بهترین نسخه از خودت؛ در چهار محور معماری ذهن، تغذیه، بدن و جذابیت فردی و حضور اجتماعی.</p><a class="dl" href="memar-zendegi-salem.pdf" download data-goatcounter-click="dl-memar-zendegi" data-goatcounter-title="دانلود کتاب معمار زندگی سالم: خود باش" data-goatcounter-no-session="1">دانلود PDF کتاب</a></div></div>
+<div class="book"><div class="cov"><img src="cover-parvaz.jpg" alt="جلد کتاب پرواز در آتش: شهدای پایگاه شکاری وحدتی" loading="lazy" onerror="this.style.display='none'"></div><div><h3>پرواز در آتش: شهدای پایگاه شکاری وحدتی</h3><p><b>نقش:</b> گردآوری (با رحمت‌الله رجبی) | <b>ناشر:</b> پارس اندیش | <b>چاپ اول:</b> ۱۴۰۳</p><p>جلد اول (کارکنان وظیفه)؛ مستندسازی زندگی‌نامه، وصیت‌نامه و تصاویر شهدای پایگاه شکاری وحدتی و رشادت‌های کارکنان وظیفه، فنی و خلبانان.</p><a class="dl" href="parvaz-dar-atash.pdf" download data-goatcounter-click="dl-parvaz-dar-atash" data-goatcounter-title="دانلود کتاب پرواز در آتش: شهدای پایگاه شکاری وحدتی" data-goatcounter-no-session="1">دانلود PDF کتاب</a></div></div>
 </div>
 </div></section>
 
@@ -190,7 +196,7 @@ footer{text-align:center;color:var(--mute);font-size:.84rem;padding:14px 0 30px}
 <button class="tab" data-f="cinema">سینما و مستند</button>
 <button class="tab" data-f="media">تیزر و ویدیو</button>
 <button class="tab" data-f="book">کتاب‌ها</button>
-<button class="tab" data-f="event">رویدادها و پژوهش</button>
+<button class="tab" data-f="event">رویدادها و افتخارات</button>
 </div>
 <div class="pub" data-c="cinema"><div class="y">سینما و مستند</div><div><h3>مشاور نظامی فیلم سینمایی «منصور» <i>مشاوره سینمایی</i></h3><p>همکاری تخصصی به عنوان مشاور نظامی در تولید فیلم سینمایی «منصور»</p></div></div>
 <div class="pub" data-c="cinema"><div class="y">مستند</div><div><h3>مشاور نظامی مستندهای «شکارچی» و «خفاش» <i>مشاوره مستند</i></h3><p>همکاری تخصصی به عنوان مشاور نظامی در تولید مستندهای «شکارچی» و «خفاش»</p></div></div>
@@ -198,18 +204,44 @@ footer{text-align:center;color:var(--mute);font-size:.84rem;padding:14px 0 30px}
 <div class="pub" data-c="book"><div class="y">۱۴۰۴–۱۴۰۵</div><div><h3>تألیف دو اثر در حوزه سلامت دیجیتال و توسعه فردی <i>کتاب</i></h3><p>«زندگی دیجیتال سالم» و «معمار زندگی سالم: خود باش»</p></div></div>
 <div class="pub" data-c="book"><div class="y">۱۴۰۳</div><div><h3>گردآوری کتاب «پرواز در آتش: شهدای پایگاه شکاری وحدتی» <i>تاریخ شفاهی</i></h3><p>نشر پارس اندیش — مستندسازی زندگی‌نامه، وصیت‌نامه و تصاویر شهدای پایگاه شکاری وحدتی</p></div></div>
 <div class="pub" data-c="event"><div class="y">۱۵ دوره</div><div><h3>طراح، برنامه‌ریز و مدیر ۱۵ دوره نمایشگاه بزرگ هوایی راهیان‌نور (۱۴ دوره دزفول، ۱ دوره مهرآباد) <i>فعالیت فرهنگی</i></h3><p>۱۵ دوره نمایشگاه (۱۴ دوره دزفول + ۱ دوره مهرآباد)؛ از سال ۱۳۹۱ تا ۱۴۰۵ — بازگویی حماسه‌آفرینی‌های دفاع مقدس برای نسل‌های جدید (جهاد تبیین). همچنین مدیر اجرایی نمایشگاه دفاع مقدس مهرآباد در سال ۱۴۰۰.</p></div></div>
-<div class="pub" data-c="event"><div class="y">۱۴۰۴ و ۱۴۰۵</div><div><h3>پژوهشگر برتر اداره عقیدتی سیاسی نهاجا در سال‌های ۱۴۰۴ و ۱۴۰۵ <i>افتخار علمی</i></h3><p>کسب عنوان پژوهشگر برتر اداره عقیدتی سیاسی نیروی هوایی ارتش (نهاجا) در سال‌های ۱۴۰۴ و ۱۴۰۵</p></div></div>
-<div class="pub" data-c="event"><div class="y">فرهنگی و هنری</div><div><h3>شرکت در جشنواره‌های فرهنگی و هنری ارتش و کسب عناوین برتر <i>افتخار فرهنگی و هنری</i></h3><p>حضور در جشنواره‌های فرهنگی و هنری ارتش و کسب عناوین برتر</p></div></div>
-<div class="pub" data-c="event"><div class="y">پژوهش و رسانه</div><div><h3>مقالات علمی و فعالیت‌های روابط عمومی <i>مقاله علمی</i></h3><p>نگارش مقالات علمی در حوزه رسانه، عکاسی و فیلم‌برداری، خبرنویسی و تنظیم خبر و تعامل با رسانه ملی</p></div></div>
+<div class="pub" data-c="event"><div class="y">۱۴۰۴ و ۱۴۰۵</div><div><h3>پژوهشگر برتر اداره عقیدتی سیاسی نیروی هوایی ارتش در سال‌های ۱۴۰۴ و ۱۴۰۵ <i>افتخار علمی</i></h3><p>کسب عنوان پژوهشگر برتر اداره عقیدتی سیاسی نیروی هوایی ارتش (نهاجا) در سال‌های ۱۴۰۴ و ۱۴۰۵</p></div></div>
+<div class="pub" data-c="event"><div class="y">فرهنگی و هنری</div><div><h3>کسب عناوین برتر در جشنواره‌های سرود، تئاتر و فضای مجازی در سطح نیروی هوایی و کل ارتش <i>افتخار فرهنگی و هنری</i></h3><p>حضور در جشنواره‌های فرهنگی و هنری ارتش و کسب عناوین برتر در جشنواره‌های سرود، تئاتر و فضای مجازی</p></div></div>
+<div class="pub" data-c="event"><div class="y">پژوهش و رسانه</div><div><h3>پژوهشگر و نویسنده چندین مقاله در حوزه رسانه <i>مقاله علمی</i></h3><p>نگارش چندین مقاله در حوزه رسانه و چاپ در نشریات مختلف ارتش؛ عکاسی و فیلم‌برداری، خبرنویسی و تعامل با رسانه ملی</p></div></div>
 </div></section>
 
+<section id="articles"><div class="wrap rv">
+<div class="kicker">پژوهش و نگارش</div>
+<h2>مقاله‌های علمی</h2>
+<p style="color:var(--mute);margin-bottom:18px">مقاله‌های علمی نگارش‌شده در حوزه رسانه و مدیریت رسانه، منتشرشده در نشریات مختلف ارتش جمهوری اسلامی ایران:</p>
+<div class="articles">
+<div class="art">
+<h3>رسانه: پل ارتباطی بین سربازان و جامعه</h3>
+<p><b>نشریه:</b> ماهنامه فرهنگی، آموزشی و سرگرمی «سرباز» | <b>شماره:</b> ۳۳۱ — خرداد ۱۴۰۴</p>
+<p>بررسی نقش رسانه‌ها در ایجاد ارتباط بین سربازان و جامعه، تجربه ارتش‌های بزرگ دنیا و راهکارهایی برای ایران.</p>
+<a class="dl" href="article1.pdf" download data-goatcounter-click="dl-article1" data-goatcounter-title="دانلود مقاله رسانه: پل ارتباطی بین سربازان و جامعه" data-goatcounter-no-session="1">دانلود PDF مقاله</a>
+</div>
+<div class="art">
+<h3>مدیریت رسانه: چالش‌ها، فرصت‌ها و راهکارها در ایران</h3>
+<p><b>نشریه:</b> ماهنامه راهبردی-سیاسی «بصائر» | <b>شماره:</b> ۴۶۰ — اردیبهشت ۱۴۰۴</p>
+<p>تحلیل چالش‌ها و فرصت‌های مدیریت رسانه در ایران و ارائه راهکارهای عملی.</p>
+<a class="dl" href="article2.pdf" download data-goatcounter-click="dl-article2" data-goatcounter-title="دانلود مقاله مدیریت رسانه: چالش‌ها، فرصت‌ها و راهکارها در ایران" data-goatcounter-no-session="1">دانلود PDF مقاله</a>
+</div>
+<div class="art">
+<h3>زیر پوست شبکه‌های اجتماعی: نگاهی آماری به اعتیاد دیجیتال ایرانیان</h3>
+<p><b>نشریه:</b> ماهنامه «سرباز» | <b>شماره:</b> ۳۳۳ — مرداد ۱۴۰۴</p>
+<p>بررسی آماری اعتیاد دیجیتال و آسیب‌های شبکه‌های اجتماعی در میان ایرانیان.</p>
+<a class="dl" href="article3.pdf" download data-goatcounter-click="dl-article3" data-goatcounter-title="دانلود مقاله زیر پوست شبکه‌های اجتماعی" data-goatcounter-no-session="1">دانلود PDF مقاله</a>
+</div>
+</div>
+</div></section>
 
 <section id="cv"><div class="wrap rv">
 <div class="kicker">سوابق علمی، اجرایی، فرهنگی و رسانه‌ای</div>
 <h2>رزومه</h2>
 <div class="two">
 <div class="tl">
-<div><b>۲۳ سال خدمت</b><h3>سازمان عقیدتی سیاسی ارتش جمهوری اسلامی ایران</h3><p>مدرس دروس سازمانی عقیدتی سیاسی در دوره‌های ضمن خدمت کارکنان پایور و وظیفه</p></div>
+<div><b>۲۳ سال خدمت صادقانه</b><h3>ارتش جمهوری اسلامی ایران</h3><p>تعهد به حفظ تمامیت ارضی ایران عزیز با الگوی «ارتش فدای ملت» و نیل به درجه سرهنگ دومی</p></div>
+<div><b>۲۳ سال خدمت</b><h3>سازمان عقیدتی سیاسی ارتش</h3><p>مدرس دروس سازمانی عقیدتی سیاسی در دوره‌های ضمن خدمت کارکنان پایور و وظیفه</p></div>
 <div><b>۱۲ سال مدیریت</b><h3>مدیر فرهنگی و روابط عمومی پایگاه شکاری وحدتی</h3><p>خبرنویسی، تنظیم و ارائه اخبار پایگاه، تعامل با رسانه ملی و مدیریت فعالیت‌های فرهنگی</p></div>
 <div><b>۱۳۹۱ تا ۱۴۰۵</b><h3>طراح، برنامه‌ریز و مدیر ۱۵ دوره نمایشگاه بزرگ هوایی راهیان‌نور</h3><p>۱۵ دوره نمایشگاه (۱۴ دوره دزفول + ۱ دوره مهرآباد)؛ ۱۴ دوره در پایگاه هوایی دزفول و ۱ دوره در پایگاه هوایی مهرآباد. همچنین مدیر اجرایی نمایشگاه دفاع مقدس مهرآباد در سال ۱۴۰۰.</p></div>
 <div><b>راهیان نور و پیشرفت</b><h3>راهنمای اردوها و روایت‌گر دفاع مقدس</h3><p>راهنمای اردوهای راهیان نور و راهیان پیشرفت و روایت‌گر دفاع مقدس؛ روایت حماسه‌آفرینی‌های نیروی هوایی</p></div>
@@ -217,12 +249,14 @@ footer{text-align:center;color:var(--mute);font-size:.84rem;padding:14px 0 30px}
 <div class="tl">
 <div><b>تحصیلات تکمیلی</b><h3>کارشناسی ارشد توسعه منابع انسانی</h3><p>تمرکز بر آموزش، یادگیری سازمانی، مدیریت استعداد و شایستگی</p></div>
 <div><b>تحصیلات دانشگاهی</b><h3>کارشناسی مدیریت دولتی</h3><p>مبانی مدیریت، سازمان‌دهی و اداره امور عمومی</p></div>
-<div><b>۱۴۰۴ و ۱۴۰۵</b><h3>پژوهشگر برتر اداره عقیدتی سیاسی نهاجا در سال‌های ۱۴۰۴ و ۱۴۰۵</h3><p>کسب عنوان پژوهشگر برتر اداره عقیدتی سیاسی نیروی هوایی ارتش (نهاجا) در سال‌های ۱۴۰۴ و ۱۴۰۵</p></div>
-<div><b>فرهنگی و هنری</b><h3>شرکت در جشنواره‌های فرهنگی و هنری ارتش و کسب عناوین برتر</h3><p>حضور در جشنواره‌های فرهنگی و هنری ارتش و کسب عناوین برتر</p></div>
-<div><b>تألیف و رسانه</b><h3>نویسنده، پژوهشگر و متخصص تیزر و سینما</h3><p>تألیف ۳ جلد کتاب و نگارش مقالات علمی رسانه‌ای؛ طراحی و کارگردانی کلیپ‌های تبلیغاتی نیروی هوایی، طراحی صحنه و دکور؛ مشاور نظامی فیلم سینمایی «منصور» و مستندهای «شکارچی» و «خفاش»</p></div>
+<div><b>۱۴۰۴ و ۱۴۰۵</b><h3>پژوهشگر برتر اداره عقیدتی سیاسی نیروی هوایی ارتش در سال‌های ۱۴۰۴ و ۱۴۰۵</h3><p>کسب عنوان پژوهشگر برتر اداره عقیدتی سیاسی نیروی هوایی ارتش (نهاجا) در سال‌های ۱۴۰۴ و ۱۴۰۵</p></div>
+<div><b>فرهنگی و هنری</b><h3>کسب عناوین برتر در جشنواره‌های سرود، تئاتر و فضای مجازی در سطح نیروی هوایی و کل ارتش</h3><p>حضور در جشنواره‌های فرهنگی و هنری ارتش و کسب عناوین برتر</p></div>
+<div><b>برگزاری و روایت‌گری</b><h3>برگزارکننده ویژه‌برنامه‌های گرامیداشت جانبازان، ایثارگران و پیشکسوتان نیروی هوایی و یادواره‌های شهدا</h3><p>برگزاری مراسم گرامیداشت جانبازان، ایثارگران و پیشکسوتان نیروی هوایی و یادواره‌های شهدا؛ روایت‌گری حماسه‌آفرینی‌های نیروی هوایی در جنگ تحمیلی و خدمات ارتش در سیل و بلایای طبیعی</p></div>
+<div><b>تألیف و رسانه</b><h3>نویسنده، پژوهشگر و متخصص تیزر و سینما</h3><p>تألیف ۳ جلد کتاب، نگارش چندین مقاله در حوزه رسانه و چاپ در نشریات مختلف ارتش؛ طراحی و کارگردانی کلیپ‌های تبلیغاتی نیروی هوایی، طراحی صحنه و دکور؛ مشاور نظامی فیلم سینمایی «منصور» و مستندهای «شکارچی» و «خفاش»</p></div>
 </div>
 </div>
 </div></section>
+
 <section id="plaques"><div class="wrap rv">
 <div class="kicker">افتخارات و تقدیرها</div>
 <h2>لوح‌های تقدیر</h2>
