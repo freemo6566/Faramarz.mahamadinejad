@@ -308,13 +308,7 @@ document.querySelectorAll('.pub').forEach(p=>p.classList.toggle('h',f!=='all'&&p
     img2.loading = 'lazy';
     img2.onerror = () => fig.remove();
     const cap = document.createElement('figcaption');
-    cap.textContent = (i === 1) ? 'لوح تقدیر سازمان عقیدتی سیاسی ارتش'
-                    : (i === 2) ? 'لوح سپاس نهاجا'
-                    : (i === 3) ? 'لوح جشنواره‌های فرهنگی و هنری'
-                    : (i === 4) ? 'لوح پژوهشگر برتر نهاجا'
-                    : 'لوح تقدیر و سپاس';
     fig.appendChild(img2);
-    fig.appendChild(cap);
     gallery.appendChild(fig);
   }
 })();
